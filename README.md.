@@ -1,0 +1,15 @@
+# Deriv V50 Cloud Monitor
+
+A cloud-based monitoring service for Deriv Volatility 50 Index (R_50).
+
+## Features
+- Live Deriv tick monitoring
+- Daily high and low tracking
+- UK midnight-to-midnight monitoring periods
+- Automatic daily reset
+- Configurable price-range alerts
+- Persistent daily records
+- WhatsApp alert integration
+
+## Timezone
+Europe/London
